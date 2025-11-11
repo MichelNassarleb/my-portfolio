@@ -1,0 +1,14 @@
+/node_modules
+/dist
+/build
+/dist.zip
+/dist.tar.gz
+/dist.tar.bz2
+/dist.tar.xz
+/dist.tar.lzma
+/dist.tar.lz
+/dist.tar.gz.sha256
+/dist.tar.gz.sha512
+/dist.tar.gz.sha1
+/dist.tar.gz.md5
+/dist.tar.gz.sha256
